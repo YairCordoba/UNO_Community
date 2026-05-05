@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNO Community - Multi-Language Hello World</title>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            text-align: center;
+            background: #2d2d2d;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid #444;
+            max-width: 500px;
+            width: 90%;
+        }
+        h1 {
+            color: #ff4b2b;
+            margin-bottom: 2rem;
+            font-size: 2.5rem;
+        }
+        .card {
+            background: #3d3d3d;
+            margin: 1rem 0;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: left;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #aaa;
+            margin-bottom: 0.5rem;
+        }
+        .msg {
+            font-size: 1.1rem;
+            color: #00ff88;
+        }
+        .loading {
+            color: #ffcc00;
+            font-style: italic;
+        }
+        .error {
+            color: #ff4444;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>UNO Community</h1>
+        
+        <div class="card">
+            <div class="label">JavaScript (Node.js)</div>
+            <div id="js-msg" class="loading">Conectando con Node.js...</div>
+        </div>
+
+        <div class="card">
+            <div class="label">Python (Flask)</div>
+            <div id="python-msg" class="loading">Conectando con Python...</div>
+        </div>
+    </div>
+
+    <!-- Usando JavaScript Puro (Sin React) -->
+    <script src="script.js"></script>
+</body>
+</html>

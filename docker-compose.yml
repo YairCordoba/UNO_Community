@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  # Backend en JavaScript (Node.js)
+  node_server:
+    build: ./server
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+    volumes:
+      - ./server:/app
+      - /app/node_modules
+
+  # Backend en Python (Flask)
+  python_server:
+    build: ./python_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./python_backend:/app
+
+  # Frontend en Vanilla JS
+  client:
+    build: ./client
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./client:/app
+      - /app/node_modules
+
+networks:
+  default:
+    name: uno_network

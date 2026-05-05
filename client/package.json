@@ -1,0 +1,11 @@
+{
+  "name": "uno-community-client",
+  "version": "1.0.0",
+  "description": "Vanilla JS Frontend",
+  "scripts": {
+    "start": "serve -s . -p 3000"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
